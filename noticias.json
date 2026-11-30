@@ -1,5 +1,19 @@
 [
     {
+        "id": "senado_sancionada-lei-que-cria-campanha-contra-o-cancer-ginecologic",
+        "title": "Sancionada lei que cria campanha contra o câncer ginecológico",
+        "summary": "O presidente Lula sancionou a criação da campanha Setembro em Flor, que será realizada anualmente, no mês de setembro, para  conscientizar a população sobre a prevenção e o diagnóstico pr...",
+        "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/sancionada-lei-que-cria-campanha-contra-o-cancer-ginecologico",
+        "image": "img/noticias/senado_sancionada-lei-que-cria-campanha-contra-o-cancer-ginecologic.jpg",
+        "legenda": "Sessão plenária que aprovou o projeto de lei para instituir a campanha Setembro em Flor",
+        "credito": "Carlos Moura/Agência Senado",
+        "conteudo": "<p>O presidente Lula sancionou a criação da campanha Setembro em Flor, que será realizada anualmente, no mês de setembro, para<span class=\"Apple-converted-space\">  </span>conscientizar a população sobre a prevenção e o diagnóstico precoce dos cânceres ginecológicos.<span class=\"Apple-converted-space\"> </span></p>\n<p>A medida está prevista na <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15557.htm\" rel=\"noopener\" target=\"_blank\">Lei 15.557, de 27 de novembro de 2026</a>, que institui a campanha e estabelece a divulgação de informações sobre fatores de risco, sinais e sintomas dos tumores ginecológicos. A iniciativa também busca estimular o autocuidado e a procura pelos serviços de saúde. O objetivo é favorecer o diagnóstico oportuno, reduzir a necessidade de tratamentos mais agressivos, minimizar sequelas e salvar vidas.</p>\n<p>Entre os cânceres ginecológicos estão tumores do colo do útero, do corpo do útero, dos ovários, da vagina e da vulva. Segundo estimativas do Instituto Nacional de Câncer (Inca) citadas no parecer, o Brasil deve registrar, por ano, no triênio 2023-2025, cerca de 17 mil novos casos de câncer do colo do útero, 7,8 mil de câncer do corpo (interior) do útero e 7,3 mil de câncer de ovário.</p>\n<p>O texto teve origem no <a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/171335\" rel=\"noopener\" target=\"_blank\">PL 5.782/2023</a>,<span> </span>apresentado pela deputada federal Renilce Nicodemos (MDB-PA). No Senado foi aprovado no início de novembro, com parecer favorável da senadora Ivete da Silveira (MDB-SC).</p>\n<p>Durante a apresentação do parecer, a senadora destacou as desigualdades regionais entre os índices referentes às doenças. As taxas de mortalidade por câncer do colo do útero são mais elevadas nas regiões Norte e Nordeste, onde há maior dificuldade de acesso a ações de prevenção, rastreamento e diagnóstico precoce.</p>\n                <p class=\"text-muted\"><small>Agência Senado (Reprodução autorizada mediante citação da Agência Senado)</small></p>",
+        "fonte": "Senado Federal",
+        "fonte_url": "https://www12.senado.leg.br/hpsenado",
+        "data": "2026-11-30",
+        "delay": ""
+    },
+    {
         "id": "senado_davi-lamenta-morte-de-eunicio-e-anuncia-tres-dias-de-luto-no",
         "title": "Davi lamenta morte de Eunício e anuncia três dias de luto no Senado",
         "summary": "O presidente do Senado, Davi Alcolumbre, divulgou neste domingo (29) nota oficial de pesar pela morte do deputado federal Eunício Oliveira (MDB-CE), que presidiu o Senado e o Congresso Na...",
@@ -11,7 +25,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-30",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos",
@@ -25,7 +39,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-30",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_mulheres-cientistas-recebem-homenagem-no-senado-e-pedem-apoi",
@@ -39,7 +53,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-27",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_pesquisa-do-senado-sobre-violencia-contra-a-mulher-ganha-pre",
@@ -53,7 +67,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-27",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_emendas-a-ldo-de-2027-tentam-proteger-programas-e-mudar-a-me",
@@ -67,7 +81,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-27",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_sancionada-lei-que-atualiza-eca-para-garantir-educacao-basic",
@@ -81,7 +95,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-27",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_lei-autoriza-credito-de-r-21-5-milhoes-para-as-justicas-fede",
@@ -95,7 +109,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-27",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_davi-deseja-201cpleno-exito201d-a-luiz-carlos-trabuco-no-min",
@@ -109,7 +123,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_homenagem-a-academia-william-shakespeare-destaca-importancia",
@@ -123,7 +137,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_relatorio-do-orcamento-de-2027-mantem-aumento-de-recursos-a-",
@@ -137,7 +151,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_davi-recebe-prefeitos-e-propoe-debate-sobre-financiamento-do",
@@ -151,7 +165,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_senado-apresenta-sistema-para-acoes-de-acessibilidade-equida",
@@ -165,7 +179,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_mais-tempo-na-escola-nao-basta-sem-qualidade-e-verba-diz-ava",
@@ -179,7 +193,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga",
@@ -193,7 +207,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_conselho-de-gestao-fiscal-deve-melhorar-eficiencia-dos-gasto",
@@ -207,7 +221,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_relatorio-destaca-importancia-da-educacao-superior-catolica-",
@@ -221,7 +235,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_cct-aprova-39-concessoes-e-renovacoes-para-emissoras-de-radi",
@@ -235,7 +249,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_randolfe-faz-balanco-de-gestao-no-conselho-editorial-do-sena",
@@ -249,7 +263,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_cra-aprova-projeto-que-diferencia-aquicultura-da-pesca-extra",
@@ -263,7 +277,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_cra-aprova-ampliacao-do-prazo-de-protecao-de-novas-variedade",
@@ -277,7 +291,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_municipios-que-comprarem-da-agricultura-familiar-podem-ter-b",
@@ -291,7 +305,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_plenario-aprova-calendario-especial-para-pec-do-fundo-consti",
@@ -305,7 +319,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_relatorio-eleva-em-r-37-1-bilhoes-a-previsao-de-receita-para",
@@ -319,7 +333,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_senado-aprova-estimulo-a-inclusao-digital-de-idosos",
@@ -333,7 +347,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_bancada-feminina-cobra-mais-espaco-nas-decisoes-do-senado",
@@ -347,7 +361,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_cdh-aponta-falhas-na-execucao-de-plano-de-combate-a-violenci",
@@ -361,7 +375,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_motorista-que-causar-acidente-tera-de-fazer-teste-de-embriag",
@@ -375,7 +389,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_vai-a-plenario-inclusao-de-fundo-constitucional-do-df-na-con",
@@ -389,7 +403,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_frente-parlamentar-mista-de-defesa-seguranca-e-soberania-e-a",
@@ -403,7 +417,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_cre-recomenda-criacao-de-agencia-nacional-para-prevenir-ataq",
@@ -417,7 +431,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_grupo-brasil-bulgaria-podera-promover-visitas-e-debates-entr",
@@ -431,7 +445,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_medidas-protetivas-devem-acompanhar-mulheres-no-mercosul-apr",
@@ -445,7 +459,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_prevencao-de-erros-de-medicacao-em-hospitais-passa-em-primei",
@@ -459,7 +473,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_ampliacao-do-acesso-a-mamografia-pelo-sus-vai-a-plenario",
@@ -473,7 +487,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_senado-aprova-plano-nacional-de-cultura-para-os-proximos-10-",
@@ -487,7 +501,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_participantes-de-oficina-legislativa-serao-premiados-em-sess",
@@ -501,7 +515,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_senado-vai-analisar-uso-mais-amplo-da-linguagem-braile-no-co",
@@ -515,7 +529,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_aprovado-projeto-que-tipifica-crime-de-trafico-de-animais-si",
@@ -529,7 +543,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_aprovados-pelo-senado-4-cargos-de-desembargador-no-trt-de-go",
@@ -543,7 +557,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_sargento-reginauro-cobra-apuracao-de-assassinato-de-ex-polic",
@@ -557,7 +571,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_cadastro-de-condenados-por-violencia-contra-mulher-pode-ser-",
@@ -571,7 +585,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_confucio-moura-propoe-ajuste-no-orcamento-de-2027-para-ampli",
@@ -585,7 +599,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_escola-de-qualidade-para-os-quilombolas-e-reparacao-historic",
@@ -599,7 +613,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_davi-autoriza-atuacao-da-advocacia-do-senado-em-prol-da-imun",
@@ -613,7 +627,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_lei-do-ajuste-fiscal-e-publicada-e-ja-esta-valendo",
@@ -627,7 +641,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_humberto-costa-celebra-aprovacao-do-projeto-de-ajuste-fiscal",
@@ -641,7 +655,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_reparacao-para-populacao-negra-precisa-ser-politica-de-estad",
@@ -655,7 +669,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_paim-defende-votacao-rapida-do-estatuto-dos-caes-e-gatos",
@@ -669,7 +683,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_chico-rodrigues-comemora-liberacao-de-r-115-milhoes-para-ror",
@@ -680,20 +694,6 @@
         "legenda": "",
         "credito": "Waldemir Barreto/Agência Senado",
         "conteudo": "<p><span style=\"font-weight: 400;\">O senador Chico Rodrigues (PSB-RR) comemorou a sanção da Lei 15.549, de 2026, que determina a liberação de crédito especial de R$ 115 milhões para despesas relacionadas ao atendimento de imigrantes venezuelanos em Roraima. E</span>m pronunciamento no Plenário nesta terça-feira (24), o sendaor afirmou que os recursos devem aliviar a pressão sobre o orçamento estadual e reforçar os serviços de educação, saúde e segurança pública.</p>\n<p><span style=\"font-weight: 400;\">— Lógico que é necessário que o governo federal tome uma iniciativa no sentido de mitigar os efeitos dessas despesas, que são despesas recorrentes tanto na área da segurança pública quanto na área da agricultura e, principalmente, da saúde, pois criam um certo <em>gap</em> entre a necessidade do estado e o atendimento da população brasileira e dos imigrantes que ali vivem — disse. </span></p>\n<p><span style=\"font-weight: 400;\">Segundo Chico Rodrigues, o governo estadual havia solicitado o ressarcimento de aproximadamente R$ 300 milhões à União pelas despesas decorrentes da migração venezuelana. Após decisão do Supremo Tribunal Federal (STF) e acordo com o governo federal, o valor foi fixado em R$ 115 milhões. O senador informou que cerca de 120 mil venezuelanos vivem atualmente em Roraima e defendeu a transferência dos recursos ainda neste ano.</span></p>\n<p><span style=\"font-weight: 400;\">— Estamos fazendo gestões junto ao governo federal, à Presidência da República, à Casa Civil, ao Ministério do [Planejamento], ao Ministério da Fazenda também, para que possamos, realmente, num prazo o mais curto possível, resolver isso e que esses recursos venham a ser disponibilizados para o estado de Roraima —  afirmou. </span></p>\n                <p class=\"text-muted\"><small>Agência Senado (Reprodução autorizada mediante citação da Agência Senado)</small></p>",
-        "fonte": "Senado Federal",
-        "fonte_url": "https://www12.senado.leg.br/hpsenado",
-        "data": "2026-11-24",
-        "delay": ""
-    },
-    {
-        "id": "senado_normas-para-descarte-de-armas-sao-aprovadas-em-primeiro-turn",
-        "title": "Normas para descarte de armas são aprovadas em primeiro turno na CMA",
-        "summary": "A Comissão de Meio Ambiente (CMA) aprovou nesta terça-feira (24), em primeiro turno, projeto que estabelece normas gerais para controle, descarte e destinação final ambientalmente adequad...",
-        "link": "https://www12.senado.leg.br/noticias/materias/2026/11/24/normas-para-descarte-de-armas-sao-aprovadas-em-primeiro-turno-na-cma",
-        "image": "img/noticias/senado_normas-para-descarte-de-armas-sao-aprovadas-em-primeiro-turn.jpg",
-        "legenda": "O PL 5.771/2025 foi aprovado na forma de um texto substitutivo de Jaime Bagattoli e passará por nova votação",
-        "credito": "Geraldo Magela/Agência Senado",
-        "conteudo": "<p>A Comissão de Meio Ambiente (CMA) aprovou <span>nesta terça-feira</span> (24), em primeiro turno, projeto que estabelece normas gerais para controle, descarte e destinação final ambientalmente adequada de produtos controlados no país, como armas.</p>\n<p>Aprovado na forma de um texto substitutivo, o <a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/171556\" rel=\"noopener\" target=\"_blank\">PL 5.771/2025</a> define como produtos controlados os submetidos a controle especial do poder público, como armas de fogo, munições, explosivos e produtos químicos que possam ser utilizados na fabricação de drogas. A nova versão inclui expressamente equipamentos de proteção balística, blindagens, componentes e resíduos desses materiais, além de estabelecer regras mais detalhadas para reciclagem e reaproveitamento. </p>\n<p>O projeto, do senador Hamilton Mourão (Republicanos-RS), teve como relator o senador Jaime Bagattoli (PL-RO). Por ser terminativo na comissão, o substitutivo de Bagattoli deverá passar por segundo turno de votação na CMA. </p>\n<h3><strong>Registros </strong></h3>\n<p>Conforme o projeto, os responsáveis pela propriedade, posse ou utilização de produtos controlados, inclusive por meio de empresas contratadas, deverão manter registros sobre quantidade, tipo, datas de aquisição e descarte, local e responsável pelas operações.</p>\n<p>A documentação deverá ficar disponível às autoridades por pelo menos cinco anos. Também será obrigatória a capacitação dos envolvidos na manipulação desses produtos em segurança, cuidados ambientais e saúde do trabalho. </p>\n<h3><strong>Destinação </strong></h3>\n<p>Ao proprietário caberá promover a destruição, o descarte ou o reaproveitamento ambientalmente adequado dos produtos vencidos, sem estabilidade química, apreendidos por cancelamento de registro ou considerados impróprios para uso. O prazo máximo para destinação final será de 60 dias após a inutilização ou o recebimento do material como inservível. O texto de Bagattoli exclui desse prazo os produtos de interesse militar, que deverão seguir as regras específicas das Forças Armadas.  </p>\n<p>Empresas especializadas deverão emitir comprovantes de destruição, com identificação dos produtos, quantidades, datas, locais e responsáveis, mantendo os registros por pelo menos cinco anos. Também deverão monitorar os depósitos por câmeras de segurança, com armazenamento das imagens por no mínimo 30 dias. </p>\n<p>De acordo com a proposta, caberá aos órgãos públicos regulamentar, autorizar e fiscalizar as atividades de descarte e destinação final. O novo texto exige ainda capacidade técnica, garantias financeiras ou seguros e planos de emergência das empresas responsáveis por esses serviços. </p>\n<h3><strong>Penalidades </strong></h3>\n<p>O projeto prevê advertência, multa de R$ 15 mil a R$ 250 mil por infração, suspensão de atividades, cassação de autorização e proibição de obter novas autorizações por até dez anos. Também estabelece impedimento de participar de determinadas licitações públicas por pelo menos cinco anos. Em caso de reincidência, a multa será aplicada em dobro. O texto permite ainda acordos para corrigir irregularidades. </p>\n<h3><strong>Reaproveitamento </strong></h3>\n<p>A proposta incentiva a economia circular, permitindo o reaproveitamento de fibras balísticas, metais e vidros blindados em setores como construção civil e indústria, desde que não ofereçam riscos. Também prevê incentivos públicos à inovação, capacitação e ampliação da reciclagem. </p>\n<p>O relator condicionou a reciclagem e o reaproveitamento ao licenciamento ambiental, à apresentação de plano de gerenciamento de resíduos e à comprovação de que os materiais não oferecem riscos à segurança pública, à saúde ou ao meio ambiente. Também prevê a integração de informações aos sistemas oficiais de controle. O novo texto estabelece ainda que todas as regras entrarão em vigor 180 dias após a publicação da lei. </p>\n<p>Para Jaime Bagattoli, a proposta preenche uma lacuna na legislação e evitar que materiais perigosos permaneçam armazenados por longos períodos, sujeitos a furtos e desvios.</p>\n<p>— Esse projeto vai dar uma distinção mais clara para esses resíduos de armamento que nós temos dentro das Forças Armadas, <span>para que isso evite e também não chegue na mão dos nossos traficantes, na mão de pessoas erradas, e com isso se venha a ter um controle maior sobre essa distinção desses resíduos, principalmente de munições — afirmou Bagattoli.</span></p>\n                <p class=\"text-muted\"><small>Agência Senado (Reprodução autorizada mediante citação da Agência Senado)</small></p>",
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
