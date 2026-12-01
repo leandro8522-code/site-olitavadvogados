@@ -1,5 +1,19 @@
 [
     {
+        "id": "senado_davi-celebra-indicacao-de-geraldo-alckmin-para-ministerio-da",
+        "title": "Davi celebra indicação de Geraldo Alckmin para Ministério da Segurança Pública",
+        "summary": "O presidente do Senado e do Congresso Nacional, Davi Alcolumbre, cumprimentou o vice-presidente da República, Geraldo Alckmin, pela indicação para comandar o futuro Ministério da Seguranç...",
+        "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/davi-celebra-indicacao-de-geraldo-alckmin-para-ministerio-da-seguranca-publica",
+        "image": "img/noticias/senado_davi-celebra-indicacao-de-geraldo-alckmin-para-ministerio-da.jpg",
+        "legenda": "Presidente do Congresso, Davi Alcolumbre, ao lado do vice-presidente Geraldo Alckmin por ocasião da Marcha dos Prefeitos, em maio de 2026",
+        "credito": "Pedro Gontijo/Senado Federal",
+        "conteudo": "<p>O presidente do Senado e do Congresso Nacional, Davi Alcolumbre, cumprimentou o vice-presidente da República, Geraldo Alckmin, pela indicação para comandar o futuro Ministério da Segurança Pública. O convite foi feito pelo presidente Luiz Inácio Lula da Silva nesta segunda-feira (30).</p>\n<p>O novo ministério começa a funcionar em 2027. Alcolumbre salientou que a criação da pasta é uma consequência da proposta de emenda à Constituição (PEC) 18/2025, conhecida como PEC da Segurança Pública. A matéria foi aprovada no início de novembro pelo Congresso Nacional e aguarda promulgação.</p>\n<p>Leia a íntegra da nota:</p>\n<p><b>Nota</b></p>\n<p><em>Cumprimento o vice-presidente da República, Geraldo Alckmin, pelo convite do presidente Lula para comandar o futuro Ministério da Segurança Pública, cuja criação sucede à aprovação da PEC da Segurança Pública pelo Congresso Nacional.</em></p>\n<p><em>Desejo êxito nessa missão e reafirmo a disposição do Parlamento para o diálogo e a cooperação em favor da segurança das famílias brasileiras.</em></p>\n<p><em>Davi Alcolumbre</em></p>\n<p><em>Presidente do Senado Federal e do Congresso Nacional</em></p>\n                <p class=\"text-muted\"><small>Agência Senado (Reprodução autorizada mediante citação da Agência Senado)</small></p>",
+        "fonte": "Senado Federal",
+        "fonte_url": "https://www12.senado.leg.br/hpsenado",
+        "data": "2026-11-30",
+        "delay": ""
+    },
+    {
         "id": "senado_novo-marco-legal-para-sistema-de-pagamentos-esta-na-pauta-da",
         "title": "Novo marco legal para sistema de pagamentos está na pauta da CCJ",
         "summary": "A Comissão de Constituição e Justiça (CCJ) pode votar nesta quarta-feira (2), em reunião marcada para as 9h, o projeto que cria um novo marco legal para o Sistema de Pagamentos Brasileiro...",
@@ -11,7 +25,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-30",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-",
@@ -25,7 +39,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-30",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-",
@@ -39,7 +53,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-30",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-",
@@ -53,7 +67,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-30",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_lei-cria-campanha-permanente-de-prevencao-de-engasgos",
@@ -67,7 +81,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-30",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_eunicio-oliveira-deixa-trajetoria-de-destaque-na-politica-na",
@@ -81,7 +95,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-30",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_lei-homenageia-engenheiro-piauiense",
@@ -95,7 +109,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-30",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_sancionada-lei-que-cria-campanha-contra-o-cancer-ginecologic",
@@ -109,7 +123,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-30",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_davi-lamenta-morte-de-eunicio-e-anuncia-tres-dias-de-luto-no",
@@ -123,7 +137,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-30",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos",
@@ -137,7 +151,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-30",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_mulheres-cientistas-recebem-homenagem-no-senado-e-pedem-apoi",
@@ -151,7 +165,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-27",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_pesquisa-do-senado-sobre-violencia-contra-a-mulher-ganha-pre",
@@ -165,7 +179,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-27",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_emendas-a-ldo-de-2027-tentam-proteger-programas-e-mudar-a-me",
@@ -179,7 +193,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-27",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_sancionada-lei-que-atualiza-eca-para-garantir-educacao-basic",
@@ -193,7 +207,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-27",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_lei-autoriza-credito-de-r-21-5-milhoes-para-as-justicas-fede",
@@ -207,7 +221,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-27",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_davi-deseja-201cpleno-exito201d-a-luiz-carlos-trabuco-no-min",
@@ -221,7 +235,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_homenagem-a-academia-william-shakespeare-destaca-importancia",
@@ -235,7 +249,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_relatorio-do-orcamento-de-2027-mantem-aumento-de-recursos-a-",
@@ -249,7 +263,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_davi-recebe-prefeitos-e-propoe-debate-sobre-financiamento-do",
@@ -263,7 +277,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_senado-apresenta-sistema-para-acoes-de-acessibilidade-equida",
@@ -277,7 +291,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_mais-tempo-na-escola-nao-basta-sem-qualidade-e-verba-diz-ava",
@@ -291,7 +305,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga",
@@ -305,7 +319,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_conselho-de-gestao-fiscal-deve-melhorar-eficiencia-dos-gasto",
@@ -319,7 +333,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-26",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_relatorio-destaca-importancia-da-educacao-superior-catolica-",
@@ -333,7 +347,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_cct-aprova-39-concessoes-e-renovacoes-para-emissoras-de-radi",
@@ -347,7 +361,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_randolfe-faz-balanco-de-gestao-no-conselho-editorial-do-sena",
@@ -361,7 +375,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_cra-aprova-projeto-que-diferencia-aquicultura-da-pesca-extra",
@@ -375,7 +389,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_cra-aprova-ampliacao-do-prazo-de-protecao-de-novas-variedade",
@@ -389,7 +403,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_municipios-que-comprarem-da-agricultura-familiar-podem-ter-b",
@@ -403,7 +417,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_plenario-aprova-calendario-especial-para-pec-do-fundo-consti",
@@ -417,7 +431,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_relatorio-eleva-em-r-37-1-bilhoes-a-previsao-de-receita-para",
@@ -431,7 +445,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_senado-aprova-estimulo-a-inclusao-digital-de-idosos",
@@ -445,7 +459,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_bancada-feminina-cobra-mais-espaco-nas-decisoes-do-senado",
@@ -459,7 +473,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_cdh-aponta-falhas-na-execucao-de-plano-de-combate-a-violenci",
@@ -473,7 +487,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_motorista-que-causar-acidente-tera-de-fazer-teste-de-embriag",
@@ -487,7 +501,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_vai-a-plenario-inclusao-de-fundo-constitucional-do-df-na-con",
@@ -501,7 +515,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_frente-parlamentar-mista-de-defesa-seguranca-e-soberania-e-a",
@@ -515,7 +529,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_cre-recomenda-criacao-de-agencia-nacional-para-prevenir-ataq",
@@ -529,7 +543,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_grupo-brasil-bulgaria-podera-promover-visitas-e-debates-entr",
@@ -543,7 +557,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_medidas-protetivas-devem-acompanhar-mulheres-no-mercosul-apr",
@@ -557,7 +571,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_prevencao-de-erros-de-medicacao-em-hospitais-passa-em-primei",
@@ -571,7 +585,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_ampliacao-do-acesso-a-mamografia-pelo-sus-vai-a-plenario",
@@ -585,7 +599,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-25",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_senado-aprova-plano-nacional-de-cultura-para-os-proximos-10-",
@@ -599,7 +613,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_participantes-de-oficina-legislativa-serao-premiados-em-sess",
@@ -613,7 +627,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_senado-vai-analisar-uso-mais-amplo-da-linguagem-braile-no-co",
@@ -627,7 +641,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_aprovado-projeto-que-tipifica-crime-de-trafico-de-animais-si",
@@ -641,7 +655,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_aprovados-pelo-senado-4-cargos-de-desembargador-no-trt-de-go",
@@ -655,7 +669,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_sargento-reginauro-cobra-apuracao-de-assassinato-de-ex-polic",
@@ -669,7 +683,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_cadastro-de-condenados-por-violencia-contra-mulher-pode-ser-",
@@ -680,20 +694,6 @@
         "legenda": "Delegacia de Atendimento à Mulher em Bento Gonçalves (RS)",
         "credito": "MMULLER",
         "conteudo": "<p>O Senado recebeu da Câmara dos Deputados projeto (<a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/176423\" rel=\"noopener\" target=\"_blank\">PL 1.378/2024</a>) que amplia o Cadastro Nacional de Pessoas Condenadas por Pedofilia e por Violência contra a Mulher. A proposta altera a <a href=\"https://normas.leg.br/?urn=urn:lex:br:federal:lei:2020-10-01;14069\" rel=\"noopener\" target=\"_blank\">Lei 14.069, de 2020</a>, que atualmente restringe o banco de dados a condenados por estupro, pedofilia e predadores sexuais, para incluir outros crimes violentos contra mulheres e vulneráveis. O projeto aguarda distribuição para as comissões do Senado.</p>\n<p>A iniciativa, do deputado Alberto Fraga (PL-DF), foi aprovada na Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara antes de chegar ao Senado. Para virar lei, a proposta precisa ser aprovada pelas duas Casas e sancionada pela Presidência da República.</p>\n<p>O texto aprovado é a versão da relatora, deputada Julia Zanatta (PL-SC). De acordo com a parlamentar, a medida unificará informações de segurança pública e facilitará consultas.</p>\n<p>Segundo a proposta, o banco de dados será financiado com recursos do Fundo Nacional de Segurança Pública (FNSP) e reunirá nomes de pessoas com condenação definitiva por:</p>\n<ul>\n<li>feminicídio;</li>\n<li>estupro e estupro de vulnerável;</li>\n<li>lesão corporal contra a mulher;</li>\n<li>perseguição (stalking) e violência psicológica contra a mulher; e</li>\n<li>favorecimento da prostituição de crianças ou adolescentes.</li>\n</ul>\n<p>O projeto de Fraga previa “plataforma de prevenção criminal” com dados de “procurados pela Justiça”. A relatora considerou inconstitucional a divulgação de nomes de pessoas sem condenação definitiva, por afronta ao princípio da presunção de inocência.</p>\n<p>Julia Zanatta também suprimiu dispositivos do texto original que criavam um comitê gestor e obrigavam o governo a manter um canal telefônico, por gerarem custos e atribuições ao Poder Executivo, o que é vedado pela Constituição.</p>\n<p><em>Com Agência Câmara</em></p>\n                <p class=\"text-muted\"><small>Agência Senado (Reprodução autorizada mediante citação da Agência Senado)</small></p>",
-        "fonte": "Senado Federal",
-        "fonte_url": "https://www12.senado.leg.br/hpsenado",
-        "data": "2026-11-24",
-        "delay": ""
-    },
-    {
-        "id": "senado_confucio-moura-propoe-ajuste-no-orcamento-de-2027-para-ampli",
-        "title": "Confúcio Moura propõe ajuste no Orçamento de 2027 para ampliar investimento",
-        "summary": "O senador Confúcio Moura (MDB-RO) defendeu nesta terça-feira (24) a adoção de um ajuste orçamentário de médio e longo prazos para ampliar a capacidade de investimento do governo federal. ...",
-        "link": "https://www12.senado.leg.br/noticias/materias/2026/11/24/confucio-moura-propoe-ajuste-no-orcamento-de-2027-para-ampliar-investimento",
-        "image": "img/noticias/senado_confucio-moura-propoe-ajuste-no-orcamento-de-2027-para-ampli.jpg",
-        "legenda": "",
-        "credito": "Waldemir Barreto/Agência Senado",
-        "conteudo": "<p>O senador Confúcio Moura (MDB-RO) defendeu nesta terça-feira (24) a adoção de um ajuste orçamentário de médio e longo prazos para ampliar a capacidade de investimento do governo federal. Em pronunciamento no Plenário, ele afirmou que grande parte dos recursos da União já está comprometida com despesas obrigatórias, transferências constitucionais e pagamento de juros da dívida, o que reduz a margem disponível para novos investimentos.</p>\n<p>O parlamentar defendeu que o Executivo e o Congresso Nacional trabalhem em conjunto para reorganizar o Orçamento e evitar o agravamento das dificuldades fiscais. Como exemplos, mencionou os ajustes econômicos feitos pela Grécia e por Portugal. Também disse que a próxima composição do Congresso terá responsabilidade na condução das contas públicas e na recuperação da capacidade de investimento do país.</p>\n<p>— Eu creio que o presidente [da República], com o apoio de qualquer que seja a natureza do Congresso, terá que entender essa situação em que nós vamos mergulhar. Há a necessidade de um ajuste orçamentário no médio e no longo prazo, arrumar esse Orçamento, dar essa visibilidade. Nós não podemos afundar em crises, deixar as coisas saírem do controle, sob nenhuma hipótese. Não temos condição — afirmou o senador.</p>\n<p>Para Confúcio Moura, a aprovação do projeto de lei complementar do ajuste fiscal (<a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/176328\" rel=\"noopener\" target=\"_blank\">PLP 299/2026</a>) na Câmara e no Senado é um bom exemplo de responsabilidade orçamentária:</p>\n<p>— Um bom caminho inicial para estes novos tempos de uma realidade dura que vamos atravessar de agora para a frente — afirmou.</p>\n<p>O projeto foi sancionado e publicado como Lei Complementar 239, em edição extra do <em>Diário Oficial da União</em> (DOU) desta terça-feira. </p>\n\n                <p class=\"text-muted\"><small>Agência Senado (Reprodução autorizada mediante citação da Agência Senado)</small></p>",
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-11-24",
