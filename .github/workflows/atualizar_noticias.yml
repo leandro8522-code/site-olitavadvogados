@@ -32,6 +32,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "Nenhuma notícia nova para salvar hoje."
           else
-            git commit -m "Atualização automática de notícias [skip ci]"
+            git commit -m "Atualização automática de notícias"
             git push
           fi
