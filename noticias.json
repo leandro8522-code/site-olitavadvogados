@@ -1,5 +1,19 @@
 [
     {
+        "id": "senado_mp-amplia-recursos-de-loterias-para-esporte-e-destina-parcel",
+        "title": "MP amplia recursos de loterias para esporte e destina parcela à Embratur",
+        "summary": "O governo federal publicou medida provisória que amplia a parcela da arrecadação de loterias destinada ao esporte e reserva 0,83% dos recursos para a Agência Brasileira de Promoção Intern...",
+        "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/mp-amplia-recursos-de-loterias-para-esporte-e-destina-parcela-a-embratur",
+        "image": "img/noticias/senado_mp-amplia-recursos-de-loterias-para-esporte-e-destina-parcel.jpg",
+        "legenda": "Mega-sena, quina e lotofácil estão entre as loterias alcançadas pelas mudanças previstas na MP 1.407/2026",
+        "credito": "jaraguanoticia.com.br",
+        "conteudo": "<p>O governo federal publicou medida provisória que amplia a parcela da arrecadação de loterias destinada ao esporte e reserva 0,83% dos recursos para a Agência Brasileira de Promoção Internacional do Turismo (Embratur). Para isso, o percentual de arrecadação com as loterias destinado ao pagamento de prêmios e ao recolhimento do Imposto de Renda sobre as premiações cai de 43,79% para 41,68%. A  MP <a href=\"https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176942\" rel=\"noopener\" target=\"_blank\">1.407/2026</a>, publicada na edição do <em>Diário Oficial da União de quinta-feira (10)</em>, já está em vigor, mas precisa ser aprovada pela Câmara dos Deputados e pelo Senado para ser convertida definitivamente em lei.</p>\n<div>A mudança alcança a arrecadação das loterias de prognósticos numéricos como a Mega-Sena, Loto Fácil, Quina, Loto Mania, entre outras.<span class=\"Apple-converted-space\"> </span></div>\n<p>O texto altera a <a href=\"https://normas.leg.br/?urn=urn:lex:br:federal:lei:2018-12-12;13756\" rel=\"noopener\" target=\"_blank\">Lei 13.756, de 2018</a>, que trata da destinação do dinheiro arrecadado com as loterias. O percentual destinado à área do esporte passa de 4,36% para 4,83%. Os recursos adicionais serão distribuídos entre entidades do esporte olímpico, paralímpico, estudantil, universitário e de clubes. </p>\n<p>Desse total, 3,53% permanecem destinados ao Ministério do Esporte. O restante será repartido entre entidades esportivas:</p>\n<ul>\n<li><span></span>0,62% para o Comitê Brasileiro de Clubes (CBC);</li>\n<li><span></span>0,34% para a Confederação Brasileira do Desporto Escolar (CBDE);</li>\n<li><span></span>0,23% para a Confederação Brasileira do Desporto Universitário (CBDU); e</li>\n<li><span></span>0,11% para o Comitê Brasileiro de Clubes Paralímpicos (CBCP).</li>\n</ul>\n<p>A medida também eleva de 1,73% para 2,24% a parcela destinada ao Comitê Olímpico do Brasil (COB). Para o Comitê Paralímpico Brasileiro (CPB), o percentual aumenta de 0,96% para 1,26%.</p>\n<p><b>Embratur</b></p>\n<p>Além dos recursos para o esporte, a MP cria uma destinação de 0,83% da arrecadação da loteria de prognósticos para a Embratur. A agência é responsável pela promoção internacional dos destinos e produtos turísticos brasileiros.</p>\n<p>Para compensar as novas destinações, o percentual reservado ao pagamento de prêmios e ao recolhimento do Imposto de Renda incidente sobre as premiações cai de 43,79% para 41,68%. A parcela de 19,13% destinada às despesas de custeio e manutenção do operador da loteria permanece inalterada.</p>\n                <p class=\"text-muted\"><small>Agência Senado (Reprodução autorizada mediante citação da Agência Senado)</small></p>",
+        "fonte": "Senado Federal",
+        "fonte_url": "https://www12.senado.leg.br/hpsenado",
+        "data": "2026-12-11",
+        "delay": ""
+    },
+    {
         "id": "senado_davi-participa-da-diplomacao-eleitoral-de-lula-e-alckmin-no-",
         "title": "Davi participa da diplomação eleitoral de Lula e Alckmin no TSE",
         "summary": "O presidente do Senado, Davi Alcolumbre, participou da cerimônia de diplomação do presidente da República, Luiz Inácio Lula da Silva, e do vice-presidente, Geraldo Alckmin, nesta quinta-f...",
@@ -11,7 +25,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_izalci-exalta-trabalha-dos-auditores-independentes-em-sessao",
@@ -25,7 +39,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_marco-legal-das-financas-abertas-avanca-no-senado",
@@ -39,7 +53,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_cra-aprova-titulo-de-capital-nacional-da-proteina-animal-par",
@@ -53,7 +67,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-d",
@@ -67,7 +81,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_politica-nacional-de-incentivo-a-fruticultura-segue-para-o-p",
@@ -81,7 +95,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_comissao-aprova-uso-de-credito-rural-para-pequenas-usinas-de",
@@ -95,7 +109,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_termos-como-leite-e-iogurte-podem-ficar-restritos-a-produtos",
@@ -109,7 +123,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_cra-aprova-reducao-da-fracao-minima-de-parcelamento-de-imove",
@@ -123,7 +137,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_leila-barros-e-atletas-olimpicos-recebem-homenagem-no-senado",
@@ -137,7 +151,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_uso-de-caes-farejadores-na-fiscalizacao-agropecuaria-segue-p",
@@ -151,7 +165,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_girao-pede-fiscalizacao-dos-gastos-com-reforma-do-castelao-1",
@@ -165,7 +179,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_cas-cobrara-cumprimento-de-leis-que-garantem-tratamento-de-c",
@@ -179,7 +193,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara",
@@ -193,7 +207,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_lei-estende-para-20-anos-prazo-de-reparacao-civil-para-abuso",
@@ -207,7 +221,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_cma-aprova-projeto-que-amplia-incentivos-fiscais-a-reciclage",
@@ -221,7 +235,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_dia-nacional-da-limpeza-pode-ser-celebrado-em-20-de-setembro",
@@ -235,7 +249,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_plano-nacional-busca-reduzir-acidentes-com-fauna-silvestre",
@@ -249,7 +263,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_emenda-protege-liberdade-religiosa-em-projeto-sobre-maus-tra",
@@ -263,7 +277,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_reserva-de-santa-isabel-pode-virar-parque-nacional",
@@ -277,7 +291,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_agosto-sera-o-mes-nacional-de-combate-a-desigualdade-social-",
@@ -291,7 +305,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_mp-destina-r-15-4-bi-para-subsidiar-diesel",
@@ -305,7 +319,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_lei-cria-mobilizacao-de-21-dias-contra-violencia-e-racismo-c",
@@ -319,7 +333,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-sena",
@@ -333,7 +347,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-des",
@@ -347,7 +361,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_davi-cancela-sessao-do-congresso-prevista-para-quinta-feira",
@@ -361,7 +375,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_senado-aprova-regulacao-do-streaming-que-vai-a-sancao",
@@ -375,7 +389,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_senado-aprova-projeto-que-aumenta-penas-para-crimes-sexuais",
@@ -389,7 +403,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_aprovado-protocolo-de-atendimento-a-mulher-vitima-de-violenc",
@@ -403,7 +417,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-10",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_senado-confirma-acordo-do-mercosul-sobre-medidas-protetivas-",
@@ -417,7 +431,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_vai-a-sancao-prazo-maior-de-protecao-a-novas-variedades-de-p",
@@ -431,7 +445,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_inaugurado-o-senado-cultural-novo-espaco-publico-da-capital-",
@@ -445,7 +459,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tri",
@@ -459,7 +473,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamen",
@@ -473,7 +487,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_isencao-para-transporte-aquaviario-no-norte-e-no-nordeste-va",
@@ -487,7 +501,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_congresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-",
@@ -501,7 +515,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_condenacao-no-exterior-por-crime-contra-vulneravel-pode-ter-",
@@ -515,7 +529,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_pacto-dos-tres-poderes-reduz-prazo-de-concessao-de-medidas-p",
@@ -529,7 +543,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_sugestao-popular-de-piso-a-psicologos-de-r-100-por-consulta-",
@@ -543,7 +557,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_autorizados-emprestimos-para-mobilidade-urbana-e-gestao-fisc",
@@ -557,7 +571,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_avanca-regra-mais-rigida-para-reincidencia-e-pratica-habitua",
@@ -571,7 +585,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_relatorio-da-cdh-defende-erguer-memorial-dos-lanceiros-negro",
@@ -585,7 +599,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_cdh-propoe-medidas-para-reforcar-buscas-por-criancas-desapar",
@@ -599,7 +613,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_comissao-aprova-dia-nacional-do-gestor-de-frotas-texto-vai-a",
@@ -613,7 +627,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos",
@@ -627,7 +641,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_senadores-pedem-adiamento-do-leilao-da-rota-agro-central",
@@ -641,7 +655,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_davi-alcolumbre-participa-da-posse-do-presidente-e-do-vice-p",
@@ -655,7 +669,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_sustentacao-oral-em-julgamento-de-habeas-corpus-vai-a-plenar",
@@ -669,7 +683,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_cas-aprova-acompanhamento-de-paciente-com-cancer-desde-a-sus",
@@ -680,20 +694,6 @@
         "legenda": "O senador Jayme Campos leu o parecer do senador Wilder Morais",
         "credito": "Geraldo Magela/Agência Senado",
         "conteudo": "<p><span>O acompanhamento de pacientes com câncer desde a suspeita da doença é uma das medidas previstas em projeto, aprovado pela Comissão de Assuntos Sociais (CAS) nesta quarta-feira (9), na forma de substitutivo apresentado pelo senador Wilder Morais (PL-GO). A proposta segue para análise do Plenário.</span></p>\n<p><span>De autoria da deputada Tereza Nelma, o </span><a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/167996\">PL 4.272/2021</a> altera o <a href=\"https://normas.leg.br/?urn=urn:lex:br:federal:lei:2023-12-19;14758\">Programa Nacional de Navegação da Pessoa com Diagnóstico de Câncer</a> e a <a href=\"https://legis.senado.leg.br/norma/549956\">Lei Orgânica da Saúde</a><span>. A navegação consiste na busca ativa e no acompanhamento individual dos processos envolvidos no diagnóstico e no tratamento da doença. Pelo texto aprovado na CAS, esse acompanhamento deve começar assim que houver suspeita de câncer ou confirmação do diagnóstico.</span></p>\n<p><span>A proposta também prevê o monitoramento individualizado dos casos, conforme os protocolos do Sistema Único de Saúde (SUS), e a orientação dos pacientes sobre a doença e as etapas do tratamento. Segundo Wilder, a medida contribui para facilitar o acesso aos serviços e integrar o atendimento nos diferentes locais de assistência. </span></p>\n<p><span>— Essa medida facilita o acesso aos serviços de saúde, melhora a comunicação entre os locais de atendimento e garante um cuidado mais integrado, rápido e humanizado — afirma o relator, em trecho do parecer lido pelo senador Jayme Campos (União-MT).</span></p>\n<h3><strong>Alterações no substitutivo</strong></h3>\n<p><span>O substitutivo retirou dispositivos do projeto original que, na avaliação do relator, repetiam determinações já previstas na legislação, como a busca ativa de pacientes, a garantia de diagnóstico em tempo oportuno e a articulação entre os entes federativos. Também excluiu a previsão de capacitação específica para profissionais de enfermagem. Para Wilder, a formação não deve ficar restrita a uma categoria, pois a navegação exige a atuação integrada de diferentes profissionais de saúde.</span></p>\n                <p class=\"text-muted\"><small>Agência Senado (Reprodução autorizada mediante citação da Agência Senado)</small></p>",
-        "fonte": "Senado Federal",
-        "fonte_url": "https://www12.senado.leg.br/hpsenado",
-        "data": "2026-12-09",
-        "delay": ""
-    },
-    {
-        "id": "senado_vao-a-plenario-novas-regras-para-infraestruturas-do-mercado-",
-        "title": "Vão a Plenário novas regras para infraestruturas do mercado financeiro",
-        "summary": "A Comissão de Constituição e Justiça (CCJ) aprovou nesta quarta-feira (9) projeto que estabelece novas regras para os sistemas responsáveis por pagamentos, transferências de recursos e ne...",
-        "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vao-a-plenario-novas-regras-para-infraestruturas-do-mercado-financeiro",
-        "image": "img/noticias/senado_vao-a-plenario-novas-regras-para-infraestruturas-do-mercado-.jpg",
-        "legenda": "O senador Rogério Carvalho relatou o projeto da Presidência da República",
-        "credito": "Geraldo Magela/Agência Senado",
-        "conteudo": "<p><span>A Comissão de Constituição e Justiça (CCJ) aprovou nesta quarta-feira (9) projeto que estabelece novas regras para os sistemas responsáveis por pagamentos, transferências de recursos e negociações de títulos no mercado financeiro. A proposta segue para análise do Plenário em regime de urgência.</span></p>\n<p><span>O </span><a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/166290\" rel=\"noopener\" target=\"_blank\"><span>PL 2.926/2023</span></a><span> revoga a </span><a href=\"https://normas.leg.br/?urn=urn:lex:br:federal:lei:2001-03-27;10214\" rel=\"noopener\" target=\"_blank\"><span>Lei 10.214, de 2001</span></a><span> e altera a </span><a href=\"https://normas.leg.br/?urn=urn:lex:br:federal:lei:2013-10-09;12865\" rel=\"noopener\" target=\"_blank\"><span>Lei 12.865, de 2013</span></a><span>, além de outras normas, para consolidar em lei as regras de funcionamento e fiscalização das infraestruturas do mercado financeiro. Essa rede integra o Sistema de Pagamentos Brasileiro (SPB) e é responsável por processar pagamentos, transferir recursos, custodiar títulos e registrar operações financeiras.  </span></p>\n<p><span>A proposta, de autoria da Presidência da República, recebeu parecer favorável, com ajustes, do senador Rogério Carvalho (PT-SE).</span></p>\n<h3><strong>Atribuições</strong></h3>\n<p><span>Segundo o relator, parte das regras que disciplinam essas atividades está atualmente em normas dos órgãos reguladores, enquanto as leis que tratam do assunto estão dispersas.</span></p>\n<p><span>— Atualmente, essa matéria tem uma profunda disciplina infralegal e é apenas tratada de forma esparsa pela lei. O projeto de lei visa organizar isso e elevar a força normativa da regulação ao nível legal. Apenas por lei, por exemplo, consegue-se disciplinar as competências do Banco Central e da Comissão de Valores Mobiliários para a supervisão desse aspecto do mercado ou consegue-se estabelecer a necessidade de afetação de determinado patrimônio — disse o relator.</span></p>\n<p><span>A proposta define as atribuições do Banco Central, da Comissão de Valores Mobiliários (CVM) e do Conselho Monetário Nacional (CMN) na regulamentação e na supervisão dessas atividades. Segundo Carvalho, a mudança deixará mais claras as responsabilidades de cada órgão e adequará a legislação brasileira a princípios internacionais de funcionamento desses sistemas.</span></p>\n<p><span>O projeto também prevê a conexão e a troca de informações entre os diferentes sistemas, processo chamado de interoperabilidade. Na avaliação do relator, a medida pode impedir que a falta de integração seja usada para restringir a concorrência.</span></p>\n<h3><strong>Riscos financeiros</strong></h3>\n<p><span>As instituições deverão adotar medidas para enfrentar o risco de uma das partes não cumprir suas obrigações em uma operação, como deixar de efetuar um pagamento ou entregar um título.</span></p>\n<p><span>Uma das medidas previstas é a separação de parte dos bens e recursos da instituição para garantir o cumprimento dessas obrigações. Esse conjunto de bens, chamado de patrimônio de afetação, não poderá ser tomado pela Justiça para pagar outras dívidas e ficará fora dos processos de falência ou de recuperação judicial da instituição. A recuperação judicial permite que uma empresa em dificuldades negocie suas dívidas sob acompanhamento da Justiça.</span></p>\n<p><span>O Banco Central definirá quais sistemas são considerados importantes para o funcionamento do conjunto do mercado financeiro. Nesses casos, as instituições deverão assumir as obrigações das partes ou contar com um garantidor para assegurar a conclusão das operações.</span></p>\n<p><span>Quando uma instituição assume as obrigações de quem compra e de quem vende, ela é chamada de contraparte central. Se uma das partes não cumprir sua obrigação, cabe a essa instituição garantir a conclusão da operação. No Brasil, a B3, que administra a Bolsa de Valores, exerce essa função.</span></p>\n<p><span>Já o garantidor se compromete a cumprir a obrigação de um participante que deixe de fazê-lo. O Banco Central e os bancos públicos não poderão exercer essas funções, exceto nas situações permitidas pela legislação.</span></p>\n<p><span>Se as garantias não forem suficientes para cobrir as perdas, o projeto prevê regras para dividir os prejuízos entre os participantes. As instituições também deverão planejar a obtenção de recursos adicionais caso o valor de seus bens e direitos, descontadas as dívidas, fique abaixo do mínimo exigido. Nessa situação, haverá restrições à distribuição de lucros e à remuneração dos administradores.</span></p>\n<h3><strong>Garantias</strong></h3>\n<p><span>Os bens e direitos entregues pelos participantes como garantia das operações também ficarão separados do patrimônio dos participantes. Eles não poderão ser tomados pela Justiça para pagar outras dívidas e ficarão fora de processos de falência ou de recuperação judicial.</span></p>\n<p><span>Se uma instituição que atuar como contraparte central ou garantidora pagar valores ainda devidos após a conclusão das operações, terá reconhecido o direito de cobrar esses valores.</span></p>\n<p><span>As instituições que já estiverem em atividade terão prazo para se adaptar às novas regras. Entre as exigências está a adoção da forma de sociedade anônima, empresa cujo capital é dividido em ações. As que não cumprirem essa exigência poderão ter suas atividades encerradas, desde que de forma ordenada.</span></p>\n<p><span>Também será obrigatório manter e atualizar um plano de recuperação financeira, aprovado pelo Banco Central, com as medidas a serem adotadas em caso de dificuldades econômicas ou financeiras. O BC poderá exigir a execução desse plano.</span></p>\n<p><span>O texto também estabelece regras para os depositários centrais, instituições que guardam e controlam títulos e outros investimentos, e para as registradoras, responsáveis por armazenar informações sobre operações e garantias nos casos em que não é exigida a guarda por um depositário central.</span></p>\n<p><span>Empresas estrangeiras poderão atuar nesse mercado por meio de empresas controladas por elas no Brasil, mediante autorização do Banco Central. Para isso, as autoridades estrangeiras deverão permitir tratamento equivalente às empresas brasileiras. Também será necessário cumprir outras exigências, como medidas de prevenção à lavagem de dinheiro e ao financiamento do terrorismo.</span></p>\n<h3><strong>Emendas</strong></h3>\n<p>A Comissão de Assuntos Econômicos (CAE) já havia aprovado a proposta com duas emendas de redação. Na CCJ, o relator acolheu integralmente uma delas e parcialmente a outra, por meio de subemenda.</p>\n<p><span>A primeira emenda estabelece que as transferências podem ocorrer entre diferentes depositários centrais, por meio da conexão e da troca de informações entre seus sistemas. A segunda esclarece que o projeto trata exclusivamente dos registros de ativos financeiros e valores mobiliários, e não dos registros públicos realizados pelos serviços notariais e de registro, como os cartórios.</span></p>\n<p><span>Na nova versão do parecer, Rogério Carvalho retirou o dispositivo que previa tratamento diferenciado para a Central Nacional de Serviços Eletrônicos Compartilhados e para as demais centrais nacionais de tabeliães e registradores.</span></p>\n<p><span>O relator também apresentou uma emenda de redação para retirar da descrição do projeto a referência ao </span><a href=\"https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1966-11-21;73\"><span>Decreto-Lei 73, de 1966</span></a><span>, uma vez que essa norma não é alterada pela proposta. Na CCJ, foram apresentadas cinco emendas, das quais quatro foram rejeitadas e uma foi declarada prejudicada.</span></p>\n<p><span>Ao defender o projeto, Rogério Carvalho afirmou que a consolidação das regras em lei dará mais segurança às instituições e à fiscalização. Segundo o relator, a proposta traz “segurança e organização tanto à livre atuação do mercado quanto à correta supervisão dos reguladores”.</span></p>\n                <p class=\"text-muted\"><small>Agência Senado (Reprodução autorizada mediante citação da Agência Senado)</small></p>",
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-09",
