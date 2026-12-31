@@ -1,5 +1,19 @@
 [
     {
+        "id": "senado_copa-feminina-de-2027-tera-isencoes-de-tributos-federais",
+        "title": "Copa Feminina de 2027 terá isenções de tributos federais",
+        "summary": "Já está em vigor a Lei 15.621, de 2026, que concede benefícios tributários para a realização da Copa do Mundo Feminina de Futebol de 2027, que acontecerá no Brasil.\nAs isenções e suspensõ...",
+        "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais",
+        "image": "img/noticias/senado_copa-feminina-de-2027-tera-isencoes-de-tributos-federais.jpg",
+        "legenda": "Seleção brasileira durante jogo no ano passado. A Copa Feminina de 2027 acontecerá no Brasil",
+        "credito": "Lívia Villas Boas / CBF",
+        "conteudo": "<p>Já está em vigor a <a href=\"https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-29;15621\" rel=\"noopener\" target=\"_blank\">Lei 15.621, de 2026</a>, que concede benefícios tributários para a realização da Copa do Mundo Feminina de Futebol de 2027, que acontecerá no Brasil.</p>\n<p>As isenções e suspensões de tributos federais previstas são destinadas à Federação Internacional de Futebol (Fifa), a suas subsidiárias e às confederações e associações filiadas a ela; à Confederação Brasileira de Futebol (CBF); e a prestadores de serviços e empresas contratadas para o evento.</p>\n<p>Sancionada pelo presidente Luiz Inácio Lula da Silva, a lei foi publicada no <em>Diário Oficial da União</em> desta quarta-feira (30).</p>\n<p>Entre os tributos isentos estão: Imposto de Renda (IR), Imposto sobre Operações Financeiras (IOF), Imposto sobre Produtos Industrializados (IPI), Contribuição Social sobre o Lucro Líquido (CSLL), PIS/Pasep e Cofins.</p>\n<p>Jogadoras, árbitros, voluntários e integrantes das delegações que não residam no Brasil ficam isentos do IR sobre salários e premiações relacionados à competição.</p>\n<p>A importação de alimentos, medicamentos, combustíveis, materiais promocionais e outros bens destinados ao campeonato estarão livres de tributos federais. O benefício também inclui equipamentos duráveis com valor unitário de até US$ 2,2 mil.</p>\n<p>Além disso, equipamentos duráveis de valor maior importados para a competição poderão entrar no país com suspensão de tributos. Depois de utilizados, devem ser reexportados ou doados à União, a entidades beneficentes, a órgãos públicos e a organizações sem fins lucrativos. Nessas condições, a suspensão será convertida em isenção.</p>\n<p>A lei também prevê benefícios fiscais a um fundo que poderá ser criado pela Fifa para financiar projetos e eventos oficiais de longo prazo no Brasil. As desonerações terão validade de cinco anos, contados a partir de 25 de julho de 2027.</p>\n<p>A concessão dos benefícios depende de habilitação pela Receita Federal e da comprovação de que as operações estão relacionadas à competição.</p>\n<p>A nova lei teve origem em um projeto do Executivo: o <a href=\"https://www25.senado.leg.br/web/atividade/materias/-/materia/176988\" rel=\"noopener\" target=\"_blank\">PL 5.742/2026</a>. O projeto recebeu parecer favorável da senadora Leany Lemos (PSB-DF). O texto <a href=\"https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-isencoes-tributarias-para-copa-feminina-de-futebol-de-2027\" rel=\"noopener\" target=\"_blank\">foi aprovado pelo Senado em 15 de dezembro</a>.</p>\n\n<p><em>Lurya Rocha, sob supervisão de Dante Accioly.</em></p>\n                <p class=\"text-muted\"><small>Agência Senado (Reprodução autorizada mediante citação da Agência Senado)</small></p>",
+        "fonte": "Senado Federal",
+        "fonte_url": "https://www12.senado.leg.br/hpsenado",
+        "data": "2026-12-30",
+        "delay": ""
+    },
+    {
         "id": "senado_alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-cri",
         "title": "Alerta no celular vai divulgar desaparecimento de idosos, crianças e PcDs",
         "summary": "Foi publicada nesta quarta-feira (30) a Lei 15.619, de 2026, que exige alerta público imediato — em celulares — nos casos de desaparecimento de crianças, adolescentes, idosos e pessoas co...",
@@ -11,7 +25,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-30",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_sancionada-prioridade-habitacional-para-familias-de-jovens-c",
@@ -25,7 +39,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-30",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_novos-parametros-de-seguranca-para-motoristas-profissionais-",
@@ -39,7 +53,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-30",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_sancionada-com-vetos-lei-que-regulamenta-servicos-de-streami",
@@ -53,7 +67,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-30",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030",
@@ -67,7 +81,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-30",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_com-publico-mais-proximo-congresso-empossa-lula-na-terca-5-d",
@@ -81,7 +95,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-30",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_movimento-roraimeira-e-reconhecido-como-manifestacao-da-cult",
@@ -95,7 +109,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_sus-devera-distribuir-cordao-de-girassois-para-identificar-p",
@@ -109,7 +123,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
@@ -123,7 +137,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio",
@@ -137,7 +151,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no",
@@ -151,7 +165,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_lei-garante-beneficio-social-a-trabalhador-contratado-por-sa",
@@ -165,7 +179,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_toledo-no-parana-recebe-titulo-de-capital-nacional-da-protei",
@@ -179,7 +193,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queim",
@@ -193,7 +207,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_estados-tem-novo-prazo-para-uso-de-recursos-destinados-a-int",
@@ -207,7 +221,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas",
@@ -221,7 +235,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_promulgada-lei-que-institui-contrato-de-primeiro-emprego",
@@ -235,7 +249,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_lei-institui-10-de-agosto-como-dia-da-diversidade-surda",
@@ -249,7 +263,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_lei-institui-a-semana-nacional-de-enfrentamento-das-parasito",
@@ -263,7 +277,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-29",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
@@ -277,7 +291,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-28",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_vale-cultura-ja-pode-ser-usado-em-eventos-esportivos",
@@ -291,7 +305,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-28",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_salario-minimo-sera-de-r-1-743-em-2027",
@@ -305,7 +319,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-28",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_ingresso-na-pm-e-nos-bombeiros-tera-limite-de-idade-unico-no",
@@ -319,7 +333,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-28",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_vetada-inclusao-de-equoterapia-entre-praticas-terapeuticas-d",
@@ -333,7 +347,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-28",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com",
@@ -347,7 +361,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-28",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_em-ano-de-eleicoes-e-tarifaco-senado-vota-medidas-para-a-eco",
@@ -361,7 +375,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-28",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatori",
@@ -375,7 +389,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-28",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presiden",
@@ -389,7 +403,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-27",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_credito-suplementar-preve-r-3-15-milhoes-para-acoes-em-bacia",
@@ -403,7 +417,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-23",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_conselho-nacional-do-ministerio-publico-recebera-r-223-mil-p",
@@ -417,7 +431,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-23",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_tjdft-recebera-r-2-22-milhoes-para-pagamento-de-magistrados-",
@@ -431,7 +445,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-23",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_lei-libera-r-2-7-milhoes-para-quatro-ministerios",
@@ -445,7 +459,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-23",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_trt-do-parana-recebera-r-3-9-milhoes-para-aquisicao-de-terre",
@@ -459,7 +473,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-23",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais",
@@ -473,7 +487,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-23",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_congresso-tera-comissao-sobre-protecao-de-dados-e-inteligenc",
@@ -487,7 +501,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-23",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_decreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de",
@@ -501,7 +515,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-23",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_2026-um-ano-de-avancos-trabalhistas-e-novas-oportunidades-pa",
@@ -515,7 +529,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-23",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_veneziano-defende-mais-investigacoes-sobre-daniel-vorcaro-e-",
@@ -529,7 +543,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-22",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_em-pronunciamento-zequinha-marinho-se-despede-do-senado",
@@ -543,7 +557,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-22",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_girao-cobra-apuracao-de-conflitos-de-interesse-no-futebol-br",
@@ -557,7 +571,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-22",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_izalci-cobra-transparencia-sobre-medidas-para-recuperar-brb",
@@ -571,7 +585,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-22",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_senado-amplia-instrumentos-de-combate-a-violencia-contra-a-m",
@@ -585,7 +599,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-22",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_defesa-do-fortalecimento-da-industria-da-informacao-no-df-ma",
@@ -599,7 +613,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-18",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_senadores-criticam-suspensao-de-insumos-importados-para-cane",
@@ -613,7 +627,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-18",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_relatora-preve-heranca-digital-e-regime-de-bens-sob-medida-n",
@@ -627,7 +641,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-18",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_uso-de-carros-voadores-no-transporte-urbano-avanca-no-senado",
@@ -641,7 +655,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-18",
-        "delay": ""
+        "delay": "delay-1"
     },
     {
         "id": "senado_ldo-e-aprovada-com-meta-de-superavit-de-r-73-2-bilhoes",
@@ -655,7 +669,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-18",
-        "delay": "delay-1"
+        "delay": "delay-2"
     },
     {
         "id": "senado_congresso-nacional-aprova-orcamento-2027",
@@ -669,7 +683,7 @@
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-18",
-        "delay": "delay-2"
+        "delay": ""
     },
     {
         "id": "senado_congresso-torna-permanente-comissao-de-combate-a-violencia-c",
@@ -680,20 +694,6 @@
         "legenda": "Sem a mudança, o colegiado encerraria suas atividades em janeiro de 2027",
         "credito": "Jonas Pereira/Agência Senado",
         "conteudo": "<p>O Congresso Nacional aprovou nesta quinta-feira (17) a continuidade dos trabalhos da Comissão Permanente Mista de Combate à Violência contra a Mulher<span> (CMCVM)</span>, que encerrarias suas atividades em janeiro de 2027.</p>\n<p>O projeto de resolução do Congresso Nacional que garante essa continuidade (<a href=\"https://www.congressonacional.leg.br/materias/pesquisa/-/materia/176681\" rel=\"noopener\" target=\"_blank\">PRN 1/2026</a>) segue para promulgação.</p>\n<p>Apesar de ter sido instituída como comissão permanente, a Resolução do Congresso Nacional 1/2014 estabeleceu que suas atividades seriam realizadas ao longo de três legislaturas consecutivas.</p>\n<p>Com a aprovação do PRN 1/2026, fica garantido o funcionamento contínuo do colegiado, sem uma data prevista para encerramento.<span class=\"Apple-converted-space\"> </span></p>\n<p>Criada em 2014, essa comissão surgiu a partir de uma proposta da comissão parlamentar mista de inquérito que investigou a violência contra as mulheres no Brasil entre 2012 e 2013.</p>\n<h3><b>Refugiados e clima<span class=\"Apple-converted-space\"> </span></b></h3>\n<p>O PRN 1/2026 também formaliza a criação da Comissão Mista Permanente sobre Migrações Internacionais e Refugiados <span>(CMMIR)</span>. O colegiado foi instituído em 2019 por ato conjunto das presidências das duas Casas e agora passa a ter sua organização e suas competências regulamentadas.<span class=\"Apple-converted-space\"> </span></p>\n<p>A CMMIR será responsável por acompanhar, monitorar e fiscalizar questões relacionadas aos movimentos migratórios nas fronteiras brasileiras e aos direitos dos refugiados. Entre os assuntos de sua competência estão as políticas públicas de controle migratório, as causas e os efeitos dos fluxos migratórios internacionais e a defesa dos direitos das pessoas refugiadas.</p>\n<p>Além disso, o projeto também atualiza as regras da Comissão Mista Permanente sobre Mudanças Climáticas (CMMC). O objetivo é adequar sua organização às normas gerais de funcionamento das comissões mistas do Congresso Nacional, estabelecendo mandatos anuais para presidente e vice-presidente, com alternância entre senadores e deputados federais. Além disso, o texto prevê que o relator da CMMC apresentará um relatório anual das atividades desenvolvidas.<br><br><em>Vitória Clementino, sob supervisão de Dante Accioly</em></p>\n                <p class=\"text-muted\"><small>Agência Senado (Reprodução autorizada mediante citação da Agência Senado)</small></p>",
-        "fonte": "Senado Federal",
-        "fonte_url": "https://www12.senado.leg.br/hpsenado",
-        "data": "2026-12-18",
-        "delay": ""
-    },
-    {
-        "id": "senado_congresso-tera-comissao-sobre-seguranca-cibernetica-e-inteli",
-        "title": "Congresso terá comissão sobre segurança cibernética e inteligência artificial",
-        "summary": "O Congresso Nacional aprovou nesta quinta-feira (17) a criação da Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER). A nova comis...",
-        "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial",
-        "image": "img/noticias/senado_congresso-tera-comissao-sobre-seguranca-cibernetica-e-inteli.jpg",
-        "legenda": "Para o relator, Laércio Oliveira (à dir.), colegiado vai qualificar o exame das propostas legislativas sobre o tema",
-        "credito": "Carlos Moura/Agência Senado",
-        "conteudo": "<p>O Congresso Nacional aprovou nesta quinta-feira (17) a criação da Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER). A nova comissão deve ser responsável por elaborar e analisar propostas, fiscalizar políticas públicas e acompanhar os avanços tecnológicos nessas áreas. O texto segue para promulgação.<span class=\"Apple-converted-space\"> </span></p>\n<p>O projeto de resolução do Congresso (<a href=\"https://www.congressonacional.leg.br/materias/pesquisa/-/materia/162284\" rel=\"noopener\" target=\"_blank\">PRN 1/2024</a>) foi proposto pelo senador Eduardo Gomes (PL-TO) e outros parlamentares. A matéria recebeu parecer favorável do senador Laércio Oliveira (PP-SE) na forma de um texto alternativo.<span class=\"Apple-converted-space\"> </span></p>\n<p>Para o relator, a criação da comissão mista vai estimular a realização de debates com especialistas, representantes do setor produtivo, órgãos públicos e sociedade civil.<span class=\"Apple-converted-space\"> Ele argumenta que o </span>desenvolvimento acelerado das tecnologias digitais tem ampliado a relevância de matérias relacionadas à privacidade, ao tratamento de dados pessoais, à segurança das infraestruturas críticas, ao uso de sistemas automatizados de decisão e à governança dos ambientes digitais, exigindo do Congresso Nacional acompanhamento permanente e qualificado dessas transformações.</p>\n<p>— Nesse sentido, a criação de um colegiado permanente e integrado por membros da Câmara dos Deputados e do Senado tem potencial para fortalecer a capacidade institucional do Congresso Nacional nesses temas, promover maior coordenação entre as Casas, acumular conhecimento técnico e qualificar o exame das proposições legislativas relacionadas à transformação digital — disse.</p>\n<p>Entre as atribuições da comissão, estão:<span class=\"Apple-converted-space\"> </span></p>\n<ul>\n<li>elaborar e analisar propostas legislativas sobre proteção de dados, inteligência artificial e segurança cibernética; <span class=\"Apple-converted-space\"> </span></li>\n<li>acompanhar e fiscalizar políticas públicas nessas áreas; <span class=\"Apple-converted-space\"> </span></li>\n<li>promover debates e audiências públicas sobre os temas. <span class=\"Apple-converted-space\"> </span></li>\n</ul>\n<p>O colegiado também poderá articular discussões entre os Poderes, colaborar com órgãos reguladores, acompanhar casos jurídicos relevantes e monitorar tendências tecnológicas. Além disso, poderá propor medidas ao Executivo, recomendar providências ao Congresso e apresentar iniciativas para atualizar a legislação.<span class=\"Apple-converted-space\"> </span></p>\n<p>O projeto foi assinado por 31 senadores e 83 deputados. Ele prevê que a comissão seja composta por 11 senadores, 11 deputados e igual número de suplentes. A comissão mista terá atuação independente das comissões permanentes do Senado e da Câmara dos Deputados.<span class=\"Apple-converted-space\"> </span></p>\n<h3><b>Organização<span class=\"Apple-converted-space\"> </span></b></h3>\n<p>O presidente e o vice-presidente terão mandatos anuais. As funções serão exercidas alternadamente por representantes do Senado e da Câmara dos Deputados. A presidência deve ficar com um senador na primeira e na terceira sessões legislativas ordinárias de cada legislatura.<span class=\"Apple-converted-space\"> </span></p>\n<p>O relator será designado pelo presidente entre os representantes da Casa à qual pertencer o vice-presidente. Os suplentes não poderão ocupar os cargos de presidente, vice-presidente ou relator.</p>\n<p><em>Vitória Clementino, sob supervisão de Dante Accioly</em></p>\n                <p class=\"text-muted\"><small>Agência Senado (Reprodução autorizada mediante citação da Agência Senado)</small></p>",
         "fonte": "Senado Federal",
         "fonte_url": "https://www12.senado.leg.br/hpsenado",
         "data": "2026-12-18",
